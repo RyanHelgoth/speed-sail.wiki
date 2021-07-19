@@ -1,0 +1,2 @@
+- **1.0.0:** CURRENT VERSION. First realease of Speed Sail.
+- **1.1.0:** Info about this update coming soon!
