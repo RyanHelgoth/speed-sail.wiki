@@ -1,0 +1,12 @@
+- Keyboard shortcuts
+- On/off button
+- Floating slider with hide option
+- Fastforward/rewind (user set amount)
+- Custom key bindings
+- Spotify and soundcloud support
+- Maybe add additional language support with i18n
+- Last speed button that applys the last speed.
+- Firefox compatibility?
+- Color customization
+- Set slider to last applied speed on popup open or last speed button (get rid of default button)
+- Make slider non-linear
