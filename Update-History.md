@@ -1,4 +1,5 @@
-- **1.0.0:** CURRENT VERSION. First realease of Speed Sail.
+- **1.0.0:** CURRENT VERSION. 
+  - First realease of Speed Sail.
 - **1.1.0:** 
   - The slider will now be set to your last speed applied when opening the extension pop up. This makes it easier to quickly re-apply a speed selection if  it was lost by the page being refreshed or an ad being shown over the video.
   - Now values on the slider from 0.25 to 2 are incremented by 0.25, while values from 2 to 16 are incremented by 1. This makes the slider less cluttered with values and makes it easier to pick the value you want without skipping over it.
